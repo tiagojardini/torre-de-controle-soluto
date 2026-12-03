@@ -41,3 +41,18 @@
 - [ ] O que não foi faturado em 2026 deveria aparecer em 2027? Hoje o a faturar de 2027 é zero.
 - [ ] "Cobrável e não recusado": quais campos do Way-V definem isso?
 - [ ] 19 jobs sem data de abertura nem de aprovação ficaram fora do a faturar. Quais são?
+
+## De onde vem cada coluna `[hipótese]` até a etapa 1
+
+| Coluna do Painel / Base | Sistema de origem | Objeto | Observação |
+|---|---|---|---|
+| Proposta | Way-V (`OPE.001`) e Omie (projeto) | Nº `ANO.NNNN.VV` | Há números sem ponto (`20262171`). |
+| Cliente | Omie → Way-V | Cadastro de cliente | Nome curto no Painel; razão social no Extrato. |
+| Job, Serviço, Abertura, Valor do job, Situação | Way-V | Formulário OP + tabela de jobs (lookup de valor) | "Situação" é a aprovação do job (Aprovado, A fazer...), não a execução. "Abertura inferida = Sim" em 54 jobs. |
+| Área | Way-V | Área do job ou do projeto `[a confirmar]` | EPD, LEG, QLD, GET, Sem área. |
+| TIPO | Way-V | Campo Tipo do `OPE.001` | Do projeto do Omie em que a nota está lançada. |
+| PREV | Omie `[a confirmar]` | Contratos de serviço / previsões | Vazio em 2026. Em 2027 aparece na linha "Faturado sem job indicado". |
+| FATURADO | Omie | NFS-e pela data de emissão | Job lido do texto da OS. |
+| A FATURAR | Cálculo do Pixoom | Valor do job (Way-V) − faturado no ano (Omie) | Ver conferência interna: é teto. |
+
+Consistência interna: `fontes/conferencias/2026-12-03-pixoom-consistencia-interna.md`.

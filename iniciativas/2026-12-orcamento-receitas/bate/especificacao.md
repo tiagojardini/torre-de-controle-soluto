@@ -8,7 +8,7 @@
 
 ## Aba 1 · Jobs 2026 (represado)
 
-Uma linha por job ainda não faturado, já triado (sem testes, sem itens resolvidos por casamento de valor).
+Uma linha por job ainda não faturado, já triado (sem testes, sem itens resolvidos por casamento de valor). Inclui jobs de qualquer ano, "A fazer" e "Aguardando aprovação": o recorte da CEO é aplicado depois, na consolidação. Projetos com mais de 20 jobs ganham uma linha de resumo no topo. Ver `plano-do-bate.md`.
 
 | Coluna | Origem | Quem preenche |
 |---|---|---|
@@ -18,18 +18,20 @@ Uma linha por job ainda não faturado, já triado (sem testes, sem itens resolvi
 | Serviço | Way-V | — |
 | Responsável | Way-V | — |
 | Execução | Way-V | — |
+| Ano de abertura · Situação | Way-V | — |
 | Valor do job | Way-V | — |
 | Já faturado | Omie | — |
 | A faturar | Cálculo | — |
-| **Vai faturar? (S/N)** | — | Responsável |
+| **Situação real** (lista: já faturado · vai faturar · não vai faturar · não sei) | — | Responsável |
+| **Nº da NF, se já faturado** | — | Responsável |
 | **Quanto ainda vai faturar (R$)** | — | Responsável |
 | **Mês previsto** (dez/26 ou mês de 2027) | — | Responsável |
-| **Motivo** (lista: aguarda cliente · aguarda Anvisa/órgão · aguarda liberação interna · já faturado · cancelado · outro) | — | Responsável |
+| **Motivo** (lista: aguarda cliente · aguarda Anvisa/órgão · aguarda liberação interna · aguarda parcela/marco · cancelado · outro) | — | Responsável |
 | Observação | — | Responsável |
 
-## Aba 2 · Recorrência 2027
+## Aba 2 · Recorrência e projetos mensais 2027
 
-Um contrato por linha, só os que terminam em 2027 ou somem da previsão.
+Uma linha por contrato ou projeto mensal que termina em 2027, que some da previsão (faturou em nov/26 sem PREV 2027) ou cujo valor muda muito. +7% só sugerido para Recorrência.
 
 | Coluna | Quem preenche |
 |---|---|

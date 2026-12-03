@@ -1,6 +1,8 @@
 # Perguntas para alinhar com a CEO
 
 > Poucas, fechadas e com recomendação. Registre a resposta e a data; vire decisão em `decisoes/`.
+>
+> **O bate com a operação não espera estas respostas** (pedido do Ti, 03/12/2026). Até a resposta, vale a recomendação; o xlsx do bate pergunta o suficiente para qualquer resposta ser aplicada depois, como filtro.
 
 | # | Pergunta | Recomendação do Ti | Resposta | Data |
 |---|---|---|---|---|
@@ -14,3 +16,17 @@
 | 8 | Jobs da Ávita entram? | `[definir]` | | |
 | 9 | O orçamento de 2026 deveria aparecer como PREV no painel? Existe meta para 2027? | `[definir]` | | |
 | 10 | Prazo e uso: é para fechar o orçamento 2027? Vai para sócios ou investidores? | `[definir]` | | |
+| 11 | STERIS 2025.1671 (R$ 28.600/mês) e Sandoz 2023.0271 (R$ 3.718/mês) faturaram em nov/26 e não estão no PREV 2027. Foram encerrados ou faltou lançar? | Perguntar à operação no bate e, se renovam, lançar no Omie | | |
+| 12 | Roche 2025.1950 cai de R$ 30.250 para R$ 13.750/mês em 2027. É redução combinada? | Confirmar no bate | | |
+| 13 | O plano de receitas de 2026 existe em algum lugar (planilha, Omie)? Sem ele, o painel 2026 não mostra desvio. | Carregar o plano 2026 no Pixoom só se ela quiser fechar o ano contra meta | | |
+
+## Para quem mantém o Pixoom (não é para a Gisele)
+
+| # | Pergunta |
+|---|---|
+| P1 | Por que o Orçamento e o Extrato ligam nota e job de formas diferentes? 154 jobs (R$ 466 mil) têm a faturar só no Orçamento. Qual dos dois deve valer? |
+| P2 | A leitura do nº do job na OS pega números que não são job (`2026`, `6761`, `122`). Dá para exigir o padrão `NNNN.AA`? |
+| P3 | Nota que cita um job e cobre vários: dá para ratear pelo valor da OS em vez de jogar tudo no job citado? |
+| P4 | O filtro de execução do Extrato não vale para a aba A conferir. É intencional? |
+| P5 | No PREV 2027, a linha aparece como "Faturado sem job indicado". Dá para renomear para "Previsão"? |
+| P6 | A aba "Em branco no Way-V" mostra só o faturado. Dá para mostrar também o a faturar (hoje R$ 1,17 mi em branco)? |
