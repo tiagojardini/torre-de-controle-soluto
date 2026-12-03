@@ -34,6 +34,11 @@
 |---|---|
 | `controles/matriz.md` | Matriz risco × controle (5 controles propostos) |
 
+## Decisões
+| Arquivo | Decisão | Status |
+|---|---|---|
+| `decisoes/docs/decisao-001-excluir-jobs-un-testes.md` | Excluir do Way-V os jobs de teste da U.N. TESTES | aceita |
+
 ## Iniciativas
 | Pasta | Demanda | Status |
 |---|---|---|
