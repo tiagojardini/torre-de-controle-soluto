@@ -1,0 +1,37 @@
+# Índice — Grupo Soluto
+
+> Catálogo de tudo o que existe no repositório. Ao criar um arquivo, acrescente uma linha.
+> Instância do modelo `tiagojardini/torre-de-controle` (remote `modelo`).
+
+## Referências (`docs/`)
+| Arquivo | Conteúdo | Status |
+|---|---|---|
+| `docs/instrucoes-locais.md` | Usuário, leitores, sistemas e regras próprias da Soluto | rascunho |
+| `docs/objetivo.md` | Objetivo estratégico presumido e perguntas da torre | hipótese |
+| `docs/empresa.md` | Empresas, U.N., áreas, pessoas-chave | rascunho |
+| `docs/sistemas.md` | Way-V, Omie, Pixoom, SharePoint e integrações | rascunho |
+| `docs/cadeia-da-receita.md` | Elos da receita e onde quebram | rascunho |
+| `docs/glossario.md` | Termos de negócio | rascunho |
+| `docs/instrucoes-projeto-claude.md` | Texto das instruções para o Projeto no Claude | rascunho |
+
+## Indicadores
+| Arquivo | Conteúdo | Status |
+|---|---|---|
+| `indicadores/arvore.md` | Árvore de indicadores | hipótese |
+| `indicadores/scorecard.md` | Scorecard da diretoria | rascunho |
+
+## Fontes
+| Arquivo | Conteúdo |
+|---|---|
+| `fontes/docs/2026-12-03-pixoom-orcamento-de-receitas.md` | Racional do painel Orçamento de Receitas |
+| `fontes/docs/2026-12-03-pixoom-jobs-pendentes.md` | Racional do Extrato de jobs pendentes |
+
+## Controles
+| Arquivo | Conteúdo |
+|---|---|
+| `controles/matriz.md` | Matriz risco × controle (4 controles propostos) |
+
+## Iniciativas
+| Pasta | Demanda | Status |
+|---|---|---|
+| `iniciativas/2026-12-orcamento-receitas/` | Validação do Orçamento de Receitas (represado 2026, previsão 2027, renovação) | planejamento |
