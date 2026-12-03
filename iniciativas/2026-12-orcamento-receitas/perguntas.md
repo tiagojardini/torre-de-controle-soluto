@@ -32,3 +32,4 @@
 | P6 | A aba "Em branco no Way-V" mostra só o faturado. Dá para mostrar também o a faturar (hoje R$ 1,17 mi em branco)? |
 | P7 | O PREV 2027 vem dos contratos de serviço do Omie por qual caminho? Ficaram fora 4 contratos ativos (GE 2018.0033.01, STERIS 20262155 e 20262090, GCA 20262077.00: R$ 130 mil) e entraram 6 linhas sem contrato ativo (JOTEC 2025.1620, Abbott 2025.1960/20261995/96/97, CMR 20261986: R$ 39 mil). |
 | P8 | O leitor de job na OS perde listas (`0062, 0063 e 0066.26`) e números sem ano (`0094`). Dá para aplicar o ano do último item a toda a lista? Isso tira R$ 420 mil do a faturar só nos 154 jobs. |
+| P9 | Os jobs da U.N. TESTES do Way-V entram no Orçamento e no Extrato (33 jobs). Dá para excluir essa U.N. dos painéis? |
