@@ -36,6 +36,8 @@ Hoje sincronizados por scripts na VM do fornecedor Dorpa, com um painel de checa
 
 - O Omie não guarda o job. A ligação nota ↔ job depende do número do job escrito no texto da OS. Em 2026, 453 de 588 notas não citavam job (export Pixoom de 02/12/2026).
 - Jobs da Ávita ainda não entram no Extrato de Projeto do Pixoom.
+- Parte das notas de 2026 (R$ 1,22 mi: janeiro, abril, maio) foi emitida fora do Omie e existe só como título manual no contas a receber, sem OS (conferência de 03/12/2026).
+- O nº do projeto no Omie nem sempre é o da proposta no Way-V (ex.: Cytiva 2024.0029 no Omie × 2025.1776 no Pixoom).
 
 ---
 

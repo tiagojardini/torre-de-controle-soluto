@@ -27,11 +27,12 @@
 | `fontes/docs/2026-12-03-pixoom-jobs-pendentes.md` | Racional do Extrato de jobs pendentes |
 | `fontes/docs/2026-12-03-processo-faturamento-wayv-omie.md` | Processo de faturamento Way-V → Omie, a partir dos manuais da Pixoom de 03/11/2026 |
 | `fontes/conferencias/2026-12-03-pixoom-consistencia-interna.md` | Consistência interna dos 3 exports do Pixoom de 02/12/2026 |
+| `fontes/conferencias/2026-12-03-pixoom-x-omie.md` | Pixoom × Omie (API): faturado 2026, PREV 2027, 154 jobs, STERIS e Sandoz |
 
 ## Controles
 | Arquivo | Conteúdo |
 |---|---|
-| `controles/matriz.md` | Matriz risco × controle (4 controles propostos) |
+| `controles/matriz.md` | Matriz risco × controle (5 controles propostos) |
 
 ## Iniciativas
 | Pasta | Demanda | Status |
