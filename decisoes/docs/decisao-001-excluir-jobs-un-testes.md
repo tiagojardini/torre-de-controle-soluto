@@ -23,7 +23,12 @@ Os testes da integração Way-V → Omie ficaram registrados como jobs na U.N. *
 ## Consequências
 - O próximo export do Pixoom deve vir sem esses 33 jobs. Conferir na próxima carga: nenhum job da lista em nenhum painel.
 - O bate já tinha tirado esses jobs (`bate/2026-12-03-triagem.md`).
-- Ficam fora desta exclusão 4 testes da Ávita/Adalvo que não estão na U.N. TESTES (A.0038.26, A.0039.26, A.0043.26, 0001.26). Eles continuam como achado em aberto.
+- Os jobs de teste estão na U.N. TESTES em mais de um formulário (leitura de 03/12/2026, só leitura). Para limpar tudo, excluir em cada um:
+  - `OPE.002. Central de Abertura de Jobs (Soluto)`: os 33 jobs da lista do Ti.
+  - `OPE.009. Gestão de jobs e demandas operacionais (Soluto)`: 6 desses mesmos jobs também têm registro aqui (0913.26, 0915.26, 0916.26, 0917.26, 0936.26, 0939.26).
+  - `OPE.010. Gestão de jobs e demandas operacionais (Ávita)`: A.0038.26 e A.0039.26 (cliente Adalvo, R$ 1.234 cada).
+  - `OPE.012. Central de Abertura de Jobs (Ávita)`: A.0043.26 (cliente Adalvo, R$ 1.234).
+- O job 0001.26 (Adalvo, serviço "dfvfdvvfd", R$ 1.000, aberto em 07/10/2026 segundo o Orçamento do Pixoom de 02/12/2026) não foi encontrado em nenhum dos cinco formulários de jobs em 03/12/2026. Hipótese: já foi excluído depois do export. Conferir no próximo export.
 - P9 (filtro no Pixoom) continua útil para testes futuros.
 
 ## Premissas e quando revisar
