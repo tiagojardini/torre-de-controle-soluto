@@ -68,7 +68,12 @@ As respostas entram como `[promessa]`, com nome e data de quem respondeu. Nunca 
 
 A pressa vem do faturamento de dezembro: o que "vai faturar em dez/26" precisa chegar ao Marcos antes do fechamento.
 
-## O que confirmar com o Ti antes de gerar os xlsx finais
+## Decisões do Ti (03/12/2026)
+- Um arquivo por área macro, com uma pessoa de referência: **LEG** Natália Correa · **EPD** Grasiele Gonçalves e Brenda Mendoza · **QLD** Paula Sousa. O xlsx mantém a coluna Responsável do job.
+- Os 154 jobs que só o Orçamento cobra **entram** no bate.
+- Quem envia: **o Ti**.
+
+## (Respondido) O que confirmar com o Ti antes de gerar os xlsx finais
 - Um arquivo por **área** (com filtro por responsável) ou um por **responsável**? Recomendação: por área, como anotado na reunião.
 - Os 154 jobs que só o Orçamento cobra entram no bate (recomendado) ou esperam a resposta de quem mantém o Pixoom?
 - Quem envia: o Ti, ou a Fernanda como revisora do fluxo?

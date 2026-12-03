@@ -48,7 +48,7 @@ Way-V        liberação        Way-V                FIN.002 novo, 2 a 60       
 4. **A chave melhor é o FIN.002, não o texto.** A OS da integração traz `FIN.002 #N`, e o FIN.002 traz os jobs com parcela. Ligar nota → OS → FIN.002 → jobs é mais confiável que ler o nº do job no texto.
 
 ## Perguntas `[a confirmar]` com o Ti
-- [ ] O motor ainda acompanha o par de formulários HML, ou já passou para os de produção?
+- [x] O motor ainda acompanha o par de formulários HML? **Não**: segundo o Ti (03/12/2026), todos já estão em produção e nomeados corretamente.
 - [ ] Os ~146 FIN.001/FIN.002 "precisam de ajuste" de 03/11 foram resolvidos? Qual o número hoje?
 - [ ] Quanto do faturamento de jobs de nov/26 saiu pela integração (OS com `Way-V Import - FIN.002`)?
 - [ ] O Orçamento de Receitas lê a linha `Jobs: 0913.26 (1/2)` da descrição, ou outro campo da OS?
