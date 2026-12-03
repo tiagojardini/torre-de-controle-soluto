@@ -25,14 +25,14 @@
 - [ ] Aprovar com a CEO (decisões).
 
 ## Etapa 4 · Analisar
-- [ ] Triagem antes da operação: retirar testes, tratar o job de R$ 1 mi da Sandoz (2026.2171), casar por valor e data o "A conferir" com nota de mesmo valor, preencher Tipos em branco.
+- [x] Triagem antes da operação (`bate/2026-12-03-triagem.md`): retirar testes, tratar o job de R$ 1 mi da Sandoz (2026.2171), casar por valor e data o "A conferir" com nota de mesmo valor, preencher Tipos em branco.
 - [ ] Represado por projeto e responsável (Pareto).
 - [ ] Contratos de recorrência que terminam em 2027 e os que faturaram em nov/26 mas não aparecem na previsão 2027.
 - [ ] Média histórica por cliente (notas do Omie, janela a definir).
 
 ## Etapa 5 · Bater com a operação
 - [x] Plano do bate (`bate/plano-do-bate.md`).
-- [ ] Gerar um xlsx por área conforme `bate/especificacao.md`.
+- [x] Gerar um xlsx por área conforme `bate/especificacao.md` (03/12/2026).
 - [ ] Enviar, cobrar, consolidar as respostas (`[promessa]` com nome e data).
 
 ## Etapa 6 · Reportar e decidir

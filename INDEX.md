@@ -37,5 +37,6 @@
 ## Iniciativas
 | Pasta | Demanda | Status |
 |---|---|---|
+| `iniciativas/2026-12-orcamento-receitas/bate/2026-12-03-triagem.md` | Triagem do represado e conteúdo dos xlsx do bate | rascunho |
 | `iniciativas/2026-12-orcamento-receitas/bate/plano-do-bate.md` | Plano do bate com a operação (não depende da CEO) | rascunho |
 | `iniciativas/2026-12-orcamento-receitas/` | Validação do Orçamento de Receitas (represado 2026, previsão 2027, renovação) | planejamento |
