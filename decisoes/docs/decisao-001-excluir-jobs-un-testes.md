@@ -28,6 +28,7 @@ Os testes da integração Way-V → Omie ficaram registrados como jobs na U.N. *
   - `OPE.009. Gestão de jobs e demandas operacionais (Soluto)`: 6 desses mesmos jobs também têm registro aqui (0913.26, 0915.26, 0916.26, 0917.26, 0936.26, 0939.26).
   - `OPE.010. Gestão de jobs e demandas operacionais (Ávita)`: A.0038.26 e A.0039.26 (cliente Adalvo, R$ 1.234 cada).
   - `OPE.012. Central de Abertura de Jobs (Ávita)`: A.0043.26 (cliente Adalvo, R$ 1.234).
+- **Executado em 03/12/2026 (fim da tarde, Ti):** excluídos A.0038.26 e A.0039.26 (OPE.010), A.0043.26 (OPE.012, foi para a lixeira do Way-V) e os 6 registros do OPE.009. Falta conferir no próximo export do Pixoom que nenhum deles aparece, e se registros na lixeira deixam de ser lidos pelo Pixoom.
 - O job 0001.26 (Adalvo, serviço "dfvfdvvfd", R$ 1.000, aberto em 07/10/2026 segundo o Orçamento do Pixoom de 02/12/2026) não foi encontrado em nenhum dos cinco formulários de jobs em 03/12/2026. Hipótese: já foi excluído depois do export. Conferir no próximo export.
 - P9 (filtro no Pixoom) continua útil para testes futuros.
 
