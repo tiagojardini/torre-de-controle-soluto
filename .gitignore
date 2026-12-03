@@ -1,0 +1,20 @@
+# Dados brutos com clientes e valores: nunca versionar
+raw/*
+!raw/README.md
+
+# Planilhas e exports fora de raw/ também ficam fora
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# Configuração pessoal e credenciais
+.claude/settings.local.json
+.env
+*.key
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
