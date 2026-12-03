@@ -37,3 +37,17 @@
 ## Diferença para o Orçamento de Receitas
 
 O Orçamento de Receitas considera só **jobs abertos no ano**; o Extrato considera **aprovados a qualquer tempo**, mas só com execução concluída ou em andamento. Por isso os totais não batem (R$ 2,69 mi × R$ 2,13 mi somando as três abas). Ver conferência em `fontes/conferencias/`.
+
+## De onde vem cada coluna `[hipótese]` até a etapa 1
+
+| Coluna | Sistema de origem | Observação |
+|---|---|---|
+| Projeto (raiz), Job, Serviço, Área, Responsável | Way-V (`OPE.001` e formulário OP) | Responsável é o dono do job: é para quem vai o bate. |
+| Cliente, CNPJ | Omie → Way-V | Razão social. |
+| Aprovado em, Dias, Execução, Finalizado em | Way-V | Execução vem da linha de execução do job; "Sem execução" quando não há. |
+| Valor do job, Parcelas | Way-V (tabela de jobs) | |
+| A faturar | Cálculo do Pixoom | Supõe parcelas iguais quando há parte faturada. |
+| Situação no Omie, Outros motivos, Evidência (OS/NF) | Omie (OS e NFS-e) cruzado com o Way-V | Usa mais pistas que o Orçamento (nota no projeto, mesmo valor, OS aberta). |
+| Ver também Atrasos do mês | Pixoom | Outro painel; não somar. |
+
+Ressalva: o filtro de execução do cabeçalho não se aplica à aba A conferir (37 jobs "Sem execução"). Ver `fontes/conferencias/2026-12-03-pixoom-consistencia-interna.md`.

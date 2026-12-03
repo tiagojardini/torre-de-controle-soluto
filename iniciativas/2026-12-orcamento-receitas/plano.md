@@ -3,10 +3,12 @@
 > O ciclo de trabalho aplicado a esta iniciativa. Marque cada passo ao concluir e registre no `log.md`.
 
 ## Etapa 0 · Alinhar com a CEO
+> Não bloqueia o bate (decisão do Ti, 03/12/2026).
 - [ ] Reunião curta com as perguntas de `perguntas.md` (recorte, formato, prazo, onde mora a verdade).
 - [ ] Registrar as respostas como decisões em `decisoes/`.
 
 ## Etapa 1 · Conferir (os dados estão corretos?)
+- [x] Consistência interna dos exports (`fontes/conferencias/2026-12-03-pixoom-consistencia-interna.md`).
 - [ ] Extrair do Way-V os jobs (formulários OP) e projetos (`OPE.001`) criados até D-1.
 - [ ] Extrair do Omie as OS, notas e previsões/contratos até D-1.
 - [ ] Comparar com os exports do Pixoom: totais, contagem e os 20 maiores valores.
@@ -29,6 +31,7 @@
 - [ ] Média histórica por cliente (notas do Omie, janela a definir).
 
 ## Etapa 5 · Bater com a operação
+- [x] Plano do bate (`bate/plano-do-bate.md`).
 - [ ] Gerar um xlsx por área conforme `bate/especificacao.md`.
 - [ ] Enviar, cobrar, consolidar as respostas (`[promessa]` com nome e data).
 
