@@ -11,7 +11,7 @@ relacionado: [iniciativas/2026-12-orcamento-receitas, C-003]
 # Decisão: excluir do Way-V os jobs de teste da U.N. TESTES
 
 ## Contexto
-Os testes da integração Way-V → Omie ficaram registrados como jobs na U.N. **TESTES** do Way-V (formulário de jobs `68d2f8440c0dc4a739c61fa9`, U.N. `6902665a564936be0b6f9d9d`). Eram 33 jobs na leitura de 03/12/2026: 24 aprovados, 1 a fazer e 8 em andamento, com R$ 31 mil de "a faturar". O Pixoom levou esses jobs para o Orçamento de Receitas e para o Extrato de Projeto como se fossem receita real.
+Os testes da integração Way-V → Omie ficaram registrados como jobs na U.N. **TESTES** do Way-V (formulário de jobs `68d2f8440c0dc4a739c61fa9`, U.N. `6902665a564936be0b6f9d9d`). Eram 33 jobs na leitura de 03/12/2026: 23 aprovados, 1 a fazer e 9 em andamento, com cerca de R$ 38 mil de "a faturar" nos painéis. O Pixoom levou esses jobs para o Orçamento de Receitas e para o Extrato de Projeto como se fossem receita real.
 
 ## Opções consideradas
 1. **Excluir na origem (Way-V)**: o Pixoom deixa de mostrar os testes sem depender de filtro. Contra: some o registro dos testes.
