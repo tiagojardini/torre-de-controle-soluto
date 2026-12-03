@@ -25,6 +25,7 @@
 |---|---|
 | `fontes/docs/2026-12-03-pixoom-orcamento-de-receitas.md` | Racional do painel Orçamento de Receitas |
 | `fontes/docs/2026-12-03-pixoom-jobs-pendentes.md` | Racional do Extrato de jobs pendentes |
+| `fontes/docs/2026-12-03-processo-faturamento-wayv-omie.md` | Processo de faturamento Way-V → Omie, a partir dos manuais da Pixoom de 03/11/2026 |
 | `fontes/conferencias/2026-12-03-pixoom-consistencia-interna.md` | Consistência interna dos 3 exports do Pixoom de 02/12/2026 |
 
 ## Controles

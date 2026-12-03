@@ -20,6 +20,16 @@
 | 2 · Recorrência e projetos mensais 2027 | 18 linhas de PREV que terminam antes de dez/27, 2 recorrências sem PREV 2027 (STERIS 2025.1671, Sandoz 2023.0271), 12 projetos que faturaram em nov/26 sem PREV 2027, Roche 2025.1950 (queda) | Orçamento 2026 × 2027 | ~33 linhas |
 | 3 · Clientes 2027 (jobs) | Clientes com job em 2026 | Orçamento 2026 | `[contar após triagem]` |
 
+**Antes de enviar, separar quem deve responder (novo, a partir dos manuais de faturamento).** Pelo fluxo Job → FIN.001 → FIN.002 → OS → NF (`fontes/docs/2026-12-03-processo-faturamento-wayv-omie.md`), cada job pendente cai em um de três lugares:
+
+| Onde o job parou | Quem responde | Como sabemos |
+|---|---|---|
+| Sem FIN.001 (operação não liberou a parcela) | Operação, no xlsx do bate | Way-V: job sem FIN.001 |
+| FIN.001 liberado, FIN.002 pendente, "precisa de ajuste" ou sem OS | Marcos (Financeiro), numa lista à parte | Way-V: situação do FIN.001/FIN.002 |
+| OS aberta sem nota, ou OS cancelada | Marcos | Omie: OS do `FIN.002 #N` |
+
+Isso tira da operação o que não é dela e encurta o xlsx. Exige ler FIN.001 e FIN.002 no Way-V (só leitura). Se a leitura atrasar, o xlsx sai sem esse corte e a pergunta "Situação real" ganha a opção "liberei no Way-V (FIN.001)".
+
 Sai antes de enviar (triagem, etapa 4): testes (2018.0033 e "TESTE SERVIÇO"), Sandoz 2026.2171, jobs que casam com nota de mesmo valor e data, códigos que não são job (`2026`, `6761`...).
 
 ## Quem recebe `[fato]` (Extrato, antes da triagem)
@@ -37,7 +47,7 @@ EPD concentra 90% das linhas. Para não afogar ninguém, projetos com mais de 20
 
 ## Perguntas fechadas (aba 1)
 
-1. **Situação real** (lista): já faturado · vai faturar · não vai faturar (cancelado/cortesia) · não sei.
+1. **Situação real** (lista): já faturado · já liberei no Way-V (FIN.001) · vai faturar · não vai faturar (cancelado/cortesia) · não sei.
 2. Se já faturado: **nº da NF** (texto curto). Isso resolve os 154 jobs e o "A conferir" sem precisar de nós.
 3. Se vai faturar: **quanto** (R$) e **mês** (dez/26, jan/27 ... dez/27).
 4. **Motivo** de não ter faturado (lista): aguarda cliente · aguarda Anvisa/órgão · aguarda liberação interna · aguarda parcela/marco · cancelado · outro.
@@ -48,7 +58,8 @@ As respostas entram como `[promessa]`, com nome e data de quem respondeu. Nunca 
 
 | Quando | O quê | Quem |
 |---|---|---|
-| até sex 04/12 | Triagem (etapa 4) e responsáveis do Way-V | Claude |
+| até sex 04/12 | Triagem (etapa 4), responsáveis e situação do FIN.001/FIN.002 no Way-V | Claude |
+| sex 04/12 | Lista do Financeiro (liberado e não faturado) para o Marcos | Ti |
 | seg 07/12 | Ti revisa um xlsx de amostra (EPD) e aprova o formato | Ti |
 | seg 07/12 | Envio dos 3 arquivos por área | Ti |
 | qui 10/12 | Lembrete a quem não respondeu | Ti |
