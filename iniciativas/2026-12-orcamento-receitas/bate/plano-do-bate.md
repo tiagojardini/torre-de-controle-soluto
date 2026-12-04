@@ -81,7 +81,7 @@ Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112)
 
 | Para quem | Jobs | Valor | O que responde |
 |---|---|---|---|
-| Operação (EPD 191 · LEG 3 · QLD 4 · a distribuir pelo Ti 6) | 204 | R$ 458 mil não liberados (EPD R$ 299 mil · LEG R$ 7 mil · QLD R$ 141 mil · Ti R$ 10 mil) | Marco atingido? Quanto e quando fatura? |
+| Operação (EPD 191 · LEG 3 · QLD 3 · Ávita Care 1 · a distribuir pelo Ti 6) | 204 | R$ 458 mil não liberados (EPD R$ 299 mil · LEG R$ 7 mil · QLD R$ 44 mil · Ávita Care R$ 97 mil · Ti R$ 10 mil) | Marco atingido? Quanto e quando fatura? |
 | Operação: Pipeline de jobs (fora do represado) | 35 | R$ 168 mil (valor do job) | O cliente vai aprovar? Mês de faturamento? Cancelar no Way-V? |
 | Marcos: liberado e sem nota | 231 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
 | Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
@@ -110,7 +110,8 @@ Achados:
 |---|---|---|
 | `bate-epd` | Grasiele e Brenda (uma revisa a outra) | Giovana Festuccia e Giovana Ravagnani (saíram do time, aparecem marcadas), Julia Maria Gomes, Mirella Andrade, Jessica Todesquini, Vitor Gomes dos Santos, Akiza Amorim, Grasiele, Brenda, Giovanna Oliveira |
 | `bate-leg` | Natália Correa | Petra Ferronato, Beatriz Mendes, Natália |
-| `bate-qld` | Paula Sousa | Paula; Jocilaine (Sandoz) entrou pela área dos jobs |
+| `bate-qld` | Paula Sousa | Paula |
+| `bate-avita-care` | Jocilaine (Joci) | À parte, como Ávita Care (Ti, 04/12/2026): Sandoz 0833.26 e a liberação parada de R$ 97 mil |
 | `bate-financeiro-marcos` | Marcos | Liberado e sem nota, já faturados, concluído sem OS |
 | `bate-a-distribuir-ti` | Ti | Jobs no nome do Ti ou sem responsável; o Ti distribui |
 
