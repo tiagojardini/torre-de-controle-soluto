@@ -24,7 +24,8 @@ Perguntas 1 e 10 de `iniciativas/2026-12-orcamento-receitas/perguntas.md`. O Ti 
 ## Consequências
 - A definição de Represado passa a "Em validação" no glossário, com o recorte de qualquer ano.
 - A consolidação de 14/12 entrega 2027 em colunas separadas: Represado confirmado · Previsto (Omie) · Renovação provável (+7%) · Promessa.
-- Ainda em aberto: Sandoz 0835.26 "Venda de ativo" (R$ 1 mi). O Ti suspeita de teste e vai checar com a Jocilaine.
+- Resolvido em 04/12/2026: Sandoz 0835.26 "Venda de ativo" (R$ 1 mi) é teste. A CEO confirmou e o Ti excluiu (ver decisao-001).
+- **Ávita Care fica fora do bate da Soluto** (Ti, 04/12/2026). O controle de faturamento dos projetos da Joci não é feito no Way-V. A CEO vai pegar com a Joci a planilha de realizado e previsto. Na projeção de 2027, a Ávita entra à parte, a partir dessa planilha.
 
 ## Premissas e quando revisar
 - Meta de receita 2027: não declarada; a referência passa a ser a margem esperada sobre a estrutura de custos.
