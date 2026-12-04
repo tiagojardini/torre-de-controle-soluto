@@ -26,6 +26,7 @@ Way-V        liberação        Way-V                FIN.002 novo, 2 a 60       
 | A OS sai com uma parcela à vista; a previsão de faturamento é o dia da inclusão. | — |
 | Criar OS não comprova nota nem recebimento. | "Só OS aberta" no Extrato é um estado real do fluxo. |
 | OS cancelada no Omie reprova o FIN.002 no Way-V em ~15 min; a parcela volta para "Aprovação pendente" e não é reagrupada sozinha. | Job pode voltar a represado depois de ter tido OS. |
+| **Agrupamento (Ti, 04/12/2026):** parcelas de jobs com a mesma PO, projeto e cliente podem ser agrupadas no módulo Pixoom Fatura. O agrupamento cria um FIN.002 consolidado novo e **bloqueia os registros filhos** (5 parcelas → 1 consolidado + 5 bloqueados). Em 04/12, os 32 FIN.002 bloqueados da Soluto eram todos filhos de consolidados concluídos. | FIN.002 "bloqueado" não é pendência: a situação real é a do consolidado. |
 | Agrupar não aprova nem emite nota. Retirar e desfazer não cancelam OS nem nota. | — |
 | Motor só pega registros alterados depois de 28/09/2026 (`startsAt`). | Parcelas liberadas antes disso não entram na integração. |
 | Recorrência não passa por aqui: é faturada direto no Omie (contratos). | Já documentado em `docs/sistemas.md`. |

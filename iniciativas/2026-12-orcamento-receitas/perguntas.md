@@ -6,16 +6,16 @@
 
 | # | Pergunta | Recomendação do Ti | Resposta | Data |
 |---|---|---|---|---|
-| 1 | O represado considera só jobs abertos em 2026 (como o painel) ou aprovados a qualquer tempo (como o extrato)? Entram "A fazer" e "Aguardando aprovação"? | Qualquer tempo, com coluna de ano de abertura; "Aguardando aprovação" à parte | | |
-| 2 | O job "Venda de ativo" de R$ 1 mi (Sandoz, 2026.2171) é receita de serviço? Entra no número? | Separar e tratar como evento não recorrente | | |
+| 1 | O represado considera só jobs abertos em 2026 (como o painel) ou aprovados a qualquer tempo (como o extrato)? Entram "A fazer" e "Aguardando aprovação"? | Qualquer tempo, com coluna de ano de abertura; "Aguardando aprovação" à parte | **Qualquer ano** (ciclo regulatório é longo). Aguardando aprovação **fica fora**: o cliente ainda não aprovou o job (é carteira). decisao-002 | 2026-12-04 |
+| 2 | O job "Venda de ativo" de R$ 1 mi (Sandoz, 2026.2171) é receita de serviço? Entra no número? | Separar e tratar como evento não recorrente | Ti suspeita de teste; vai checar com a Jocilaine. Segue fora do bate. | 2026-12-04 |
 | 3 | Depois de validar, onde fica a verdade: no Way-V/Omie (e o Pixoom reflete) ou numa planilha? | Na origem; a planilha é só o instrumento do bate | | |
 | 4 | Média histórica: qual janela? Só jobs? | Últimos 12 meses fechados, por cliente × tipo | | |
-| 5 | Os 7% valem só para Recorrência ou também para projetos com mensalidade fixa? A base é o último valor mensal? | Só Recorrência, sobre o último valor mensal; projetos mensais caso a caso | | |
+| 5 | Os 7% valem só para Recorrência ou também para projetos com mensalidade fixa? A base é o último valor mensal? | Só Recorrência, sobre o último valor mensal; projetos mensais caso a caso | 7% só como estimativa na projeção 2027, até a operação confirmar. Base ainda em aberto. | 2026-12-04 |
 | 6 | Quem lança as propostas que faltam em cada área? Onde: previsão no Omie ou proposta no Way-V? | `[definir]` | | |
 | 7 | "Filtrar por U.N." quer dizer por área (EPD, LEG, QLD, GET)? | Sim, por área | | |
 | 8 | Jobs da Ávita entram? | `[definir]` | | |
 | 9 | O orçamento de 2026 deveria aparecer como PREV no painel? Existe meta para 2027? | `[definir]` | | |
-| 10 | Prazo e uso: é para fechar o orçamento 2027? Vai para sócios ou investidores? | `[definir]` | | |
+| 10 | Prazo e uso: é para fechar o orçamento 2027? Vai para sócios ou investidores? | `[definir]` | Fechar 2026 com projeção e montar 2027 (represado + Omie + renovação +7%); depois, custos → margem → bônus. decisao-002 | 2026-12-04 |
 | 11 | STERIS 2025.1671 (R$ 28.600/mês) e Sandoz 2023.0271 (R$ 3.718/mês) faturaram em nov/26 e não estão no PREV 2027. Foram encerrados ou faltou lançar? | Perguntar à operação no bate e, se renovam, lançar no Omie | Omie (03/12): STERIS = contrato 2022.0070.04, venceu 30/11/2026; Sandoz = 2023.0271.00, termina 31/12/2026 (parcela 12/12). Nenhum tem renovação lançada. Falta a resposta de negócio. | 2026-12-03 |
 | 12 | Roche 2025.1950 cai de R$ 30.250 para R$ 13.750/mês em 2027. É redução combinada? | Confirmar no bate | | |
 | 13 | O plano de receitas de 2026 existe em algum lugar (planilha, Omie)? Sem ele, o painel 2026 não mostra desvio. | Carregar o plano 2026 no Pixoom só se ela quiser fechar o ano contra meta | | |

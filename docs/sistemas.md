@@ -30,12 +30,14 @@ Hoje sincronizados por scripts na VM do fornecedor Dorpa, com um painel de checa
 ## Convenções
 
 - Nº de projeto/proposta: `ANO.NNNN.VV` (ano + número + versão; às vezes sem versão). Existem registros de 2026 sem o ponto (ex.: `20262171`). `[achado: padronizar]`
-- Job: `NNNN.AA` (ex.: `0918.26`).
+- Job: `NNNN.AA` (ex.: `0918.26`). Os jobs da **Ávita Care** têm o prefixo `A.` (ex.: `A.0044.26` = job 0044 aberto em 2026). Os da Soluto não têm prefixo.
 
 ## Pontos de quebra conhecidos
 
 - O Omie não guarda o job. A ligação nota ↔ job depende do número do job escrito no texto da OS. Em 2026, 453 de 588 notas não citavam job (export Pixoom de 02/12/2026).
-- Jobs da Ávita ainda não entram no Extrato de Projeto do Pixoom.
+- Jobs da Ávita ainda não entram no Extrato de Projeto do Pixoom. O controle de faturamento dos projetos da Ávita Care (Joci) não é gerido no Way-V: fica numa planilha da Joci (Ti, 04/12/2026).
+- Automação do Way-V que não dispara: o job 0306.26 não gerou registro no `OPE.005` (Gestão de Cosméticos ANVISA) mesmo com as condições atendidas. Só gerou depois que o Ti salvou de novo, em 04/12/2026. `[achado]`
+- Clientes que funcionam como recorrência (ex.: GE) geram jobs no `OPE.007` que são finalizados sem liberação para o `FIN.001` (job 0722.26). O job fica coberto pelo contrato, mas o Pixoom o conta como a faturar. `[achado]` Regra a definir: job de cliente em recorrência não entra no a faturar.
 - Parte das notas de 2026 (R$ 1,22 mi: janeiro, abril, maio) foi emitida fora do Omie e existe só como título manual no contas a receber, sem OS (conferência de 03/12/2026).
 - O nº do projeto no Omie nem sempre é o da proposta no Way-V (ex.: Cytiva 2024.0029 no Omie × 2025.1776 no Pixoom).
 

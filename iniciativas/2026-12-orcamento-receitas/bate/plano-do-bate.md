@@ -68,6 +68,31 @@ As respostas entram como `[promessa]`, com nome e data de quem respondeu. Nunca 
 
 A pressa vem do faturamento de dezembro: o que "vai faturar em dez/26" precisa chegar ao Marcos antes do fechamento.
 
+## Decisões do Ti (04/12/2026) — substituem o arquivo por área
+- **Uma planilha por responsável de job** e **uma para o Marcos** (o que já foi liberado e não faturou). Cada pessoa informa a expectativa de realização quando não há contrato ou previsão, e se a recorrência renova.
+- Jobs sem responsável, com "A definir" ou no nome do Ti vão para uma planilha "A distribuir", que o Ti repassa.
+- Recorrência e Clientes 2027 vão para quem tem mais jobs da proposta ou do cliente `[regra]`; sem jobs, para a referência da área (EPD Grasiele, LEG Natália, QLD Paula).
+
+## Corte operação × Financeiro (Way-V lido em 04/12/2026, só leitura) `[fato]` + `[regra]`
+
+Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112) e FIN.002 novo (47), Soluto e Ávita. Os 32 FIN.002 bloqueados são filhos de cobranças agrupadas (regra do Pixoom Fatura), não pendências. A migração de 10/11 copiou liberações do legado para o FIN.001 novo; as duplicatas (job + parcela + valor) foram contadas uma vez.
+
+**Regra:** liberado = soma das parcelas com "Aprovação para faturamento = Sim". Do a faturar do Pixoom, a parte até (liberado − faturado) é do Financeiro; o resto é da operação.
+
+| Para quem | Jobs | Valor | O que responde |
+|---|---|---|---|
+| Operação (EPD 183 · LEG 13 · QLD 3) | 199 | R$ 352 mil não liberados (EPD R$ 273 mil · LEG R$ 35 mil · QLD R$ 44 mil) | Marco atingido? Quanto e quando fatura? |
+| Operação: Pipeline de jobs (fora do represado) | 35 | R$ 168 mil (valor do job) | O cliente vai aprovar? Mês de faturamento? Cancelar no Way-V? |
+| Marcos: liberado e sem nota | 231 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
+| Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
+| Marcos: FIN.002 concluído sem OS | 3 cobranças | R$ 5 mil | O que falta |
+
+Os 35 jobs Aguardando aprovação saíram da aba Jobs e foram para a aba "Pipeline de jobs" (Brenda 20, Grasiele 9, Jessica 4, Beatriz 1, Petra 1). Um deles, Aeskins 0280.26, tem valor de job de R$ 11 no Way-V e liberação de R$ 4.950: saiu da planilha do Marcos e ficou com nota para conferir.
+
+Achados:
+- **Liberações paradas:** 50 FIN.001 abertos e não aprovados (R$ 668 mil), quase todos criados pela migração de 10/11. Inclui Brazil Regulatory 2025.0016.02 (R$ 345 mil, parcela 2/2), Abbott 2025.0011 (R$ 100 mil, no nome do Ti) e Sandoz 0833.26 (R$ 97 mil, "faturar após a emissão do COA"). Vão na aba "Liberações paradas" de cada responsável. 20 outros abertos já têm a mesma parcela aprovada: sobra da migração, a limpar.
+- **Valor liberado ≠ valor do job** em 93 jobs (ex.: Sephora 0874.26, job R$ 513 no Pixoom, FIN.001 de R$ 1.539). O valor do job mudou depois da liberação, ou a liberação usou outro valor.
+
 ## Decisões do Ti (03/12/2026)
 - Um arquivo por área macro, com uma pessoa de referência: **LEG** Natália Correa · **EPD** Grasiele Gonçalves e Brenda Mendoza · **QLD** Paula Sousa. O xlsx mantém a coluna Responsável do job.
 - Os 154 jobs que só o Orçamento cobra **entram** no bate.
@@ -77,3 +102,24 @@ A pressa vem do faturamento de dezembro: o que "vai faturar em dez/26" precisa c
 - Um arquivo por **área** (com filtro por responsável) ou um por **responsável**? Recomendação: por área, como anotado na reunião.
 - Os 154 jobs que só o Orçamento cobra entram no bate (recomendado) ou esperam a resposta de quem mantém o Pixoom?
 - Quem envia: o Ti, ou a Fernanda como revisora do fluxo?
+
+## Onde estão as planilhas
+**Decisão do Ti, 04/12/2026: uma planilha por departamento, respondida pelo gestor da área.** Motivo: há questões comerciais e valores que nem todos na equipe podem ver. Substitui a planilha por pessoa.
+
+| Planilha | Vai para | Equipe incluída |
+|---|---|---|
+| `bate-epd` | Grasiele e Brenda (uma revisa a outra) | Giovana Festuccia e Giovana Ravagnani (saíram do time, aparecem marcadas), Mirella Andrade, Jessica Todesquini, Akiza Amorim, Grasiele, Brenda, Giovanna Oliveira |
+| `bate-leg` | Natália Correa | Petra Ferronato, Beatriz Mendes, Julia Maria Gomes, Vitor Gomes dos Santos, Natália |
+| `bate-qld` | Paula Sousa | Paula |
+| `bate-financeiro-marcos` | Marcos | Liberado e sem nota, já faturados, concluído sem OS |
+
+**Distribuição do Ti em 04/12/2026:**
+- 0722.26 GE saiu do bate. A operação de LEG finalizou o job sem liberar a parcela, porque o contrato da GE passou a ser de recorrência: antes era cobrado por job. O Ti está checando se a mudança vale para todas as áreas e desde quando. Isso define o que fazer com os outros jobs do projeto 2018.0033. Os outros jobs do projeto GE 2018.0033 que estão no bate levam uma nota pedindo para confirmar se também estão cobertos. 0306.26 Avenue Hoche vai para a Akiza (EPD). 0086.26 Cosnova foi posto com a Akiza por ser Cosnova; ela deve confirmar.
+- 0366.26 Higia foi cancelado. Vai no bate da EPD, na aba "Só para registro", fora da conta.
+- Eram teste: 0068.26, 0070.26, 0028.25 e 0835.26 (este confirmado pela CEO). Ver decisao-001.
+- A Ávita Care fica fora do bate (0833.26). A CEO pega com a Joci a planilha de realizado e previsto. Ver decisao-002.
+
+Cada planilha tem a coluna Responsável em todas as abas.
+
+- Para enviar: `raw/iniciativas/2026-12-orcamento-receitas/bate/enviar-por-area-2026-12-07/` no repositório local do Ti (fora do Git). A pasta `enviar-2026-12-07/` (por pessoa) ficou obsoleta.
+- As respostas voltam para `raw/iniciativas/2026-12-orcamento-receitas/bate/respostas/`, com o mesmo nome do arquivo enviado.
