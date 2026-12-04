@@ -38,6 +38,7 @@
 | Arquivo | Decisão | Status |
 |---|---|---|
 | `decisoes/docs/decisao-001-excluir-jobs-un-testes.md` | Excluir do Way-V os jobs de teste da U.N. TESTES | aceita |
+| `decisoes/docs/decisao-002-represado-e-projecao.md` | Represado de qualquer ano; número fecha 2026 e projeta 2027 | aceita |
 
 ## Iniciativas
 | Pasta | Demanda | Status |

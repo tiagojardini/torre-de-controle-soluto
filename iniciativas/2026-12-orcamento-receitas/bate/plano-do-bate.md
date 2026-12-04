@@ -75,7 +75,7 @@ A pressa vem do faturamento de dezembro: o que "vai faturar em dez/26" precisa c
 
 ## Corte operação × Financeiro (Way-V lido em 04/12/2026, só leitura) `[fato]` + `[regra]`
 
-Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112) e FIN.002 novo (47), Soluto e Ávita. A migração de 10/11 copiou liberações do legado para o FIN.001 novo; as duplicatas (job + parcela + valor) foram contadas uma vez.
+Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112) e FIN.002 novo (47), Soluto e Ávita. Os 32 FIN.002 bloqueados são filhos de cobranças agrupadas (regra do Pixoom Fatura), não pendências. A migração de 10/11 copiou liberações do legado para o FIN.001 novo; as duplicatas (job + parcela + valor) foram contadas uma vez.
 
 **Regra:** liberado = soma das parcelas com "Aprovação para faturamento = Sim". Do a faturar do Pixoom, a parte até (liberado − faturado) é do Financeiro; o resto é da operação.
 
@@ -84,7 +84,7 @@ Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112)
 | Operação (18 planilhas) | 239 | R$ 674 mil não liberados | Marco atingido? Quanto e quando fatura? |
 | Marcos: liberado e sem nota | 232 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
 | Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
-| Marcos: FIN.002 bloqueados | 32 cobranças | R$ 40 mil | O que falta |
+| Marcos: FIN.002 concluído sem OS | 3 cobranças | R$ 5 mil | O que falta |
 
 Achados:
 - **Liberações paradas:** 50 FIN.001 abertos e não aprovados (R$ 668 mil), quase todos criados pela migração de 10/11. Inclui Brazil Regulatory 2025.0016.02 (R$ 345 mil, parcela 2/2), Abbott 2025.0011 (R$ 100 mil, no nome do Ti) e Sandoz 0833.26 (R$ 97 mil, "faturar após a emissão do COA"). Vão na aba "Liberações paradas" de cada responsável. 20 outros abertos já têm a mesma parcela aprovada: sobra da migração, a limpar.
