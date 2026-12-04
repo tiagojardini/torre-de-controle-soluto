@@ -81,7 +81,7 @@ Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112)
 
 | Para quem | Jobs | Valor | O que responde |
 |---|---|---|---|
-| Operação (EPD 183 · LEG 14 · QLD 3) | 200 | R$ 354 mil não liberados (EPD R$ 273 mil · LEG R$ 38 mil · QLD R$ 44 mil) | Marco atingido? Quanto e quando fatura? |
+| Operação (EPD 183 · LEG 13 · QLD 3) | 199 | R$ 352 mil não liberados (EPD R$ 273 mil · LEG R$ 35 mil · QLD R$ 44 mil) | Marco atingido? Quanto e quando fatura? |
 | Operação: Pipeline de jobs (fora do represado) | 35 | R$ 168 mil (valor do job) | O cliente vai aprovar? Mês de faturamento? Cancelar no Way-V? |
 | Marcos: liberado e sem nota | 231 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
 | Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
@@ -115,7 +115,7 @@ Achados:
 | `bate-a-distribuir-ti` | Ti | Sobra: liberação parada Abbott 11.25 (R$ 100 mil) e Wider (Clientes 2027) |
 
 **Distribuição do Ti em 04/12/2026:**
-- 0722.26 GE vai para a Julia (LEG). 0306.26 Avenue Hoche vai para a Akiza (EPD). 0086.26 Cosnova foi posto com a Akiza por ser Cosnova; ela deve confirmar.
+- 0722.26 GE saiu do bate: o contrato de recorrência cobre o job, então ele não é pendência. Os outros jobs do projeto GE 2018.0033 que estão no bate levam uma nota pedindo para confirmar se também estão cobertos. 0306.26 Avenue Hoche vai para a Akiza (EPD). 0086.26 Cosnova foi posto com a Akiza por ser Cosnova; ela deve confirmar.
 - 0366.26 Higia foi cancelado. Vai no bate da EPD, na aba "Só para registro", fora da conta.
 - Eram teste: 0068.26, 0070.26, 0028.25 e 0835.26 (este confirmado pela CEO). Ver decisao-001.
 - A Ávita Care fica fora do bate (0833.26). A CEO pega com a Joci a planilha de realizado e previsto. Ver decisao-002.
