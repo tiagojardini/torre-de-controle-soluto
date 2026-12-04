@@ -30,6 +30,8 @@ Os testes da integração Way-V → Omie ficaram registrados como jobs na U.N. *
   - `OPE.012. Central de Abertura de Jobs (Ávita)`: A.0043.26 (cliente Adalvo, R$ 1.234).
 - **Executado em 03/12/2026 (fim da tarde, Ti):** excluídos A.0038.26 e A.0039.26 (OPE.010), A.0043.26 (OPE.012, foi para a lixeira do Way-V) e os 6 registros do OPE.009. Falta conferir no próximo export do Pixoom que nenhum deles aparece, e se registros na lixeira deixam de ser lidos pelo Pixoom.
 - O job 0001.26 (Adalvo, serviço "dfvfdvvfd", R$ 1.000, aberto em 07/10/2026 segundo o Orçamento do Pixoom de 02/12/2026) não foi encontrado em nenhum dos cinco formulários de jobs em 03/12/2026. Hipótese: já foi excluído depois do export. Conferir no próximo export.
+- **04/12/2026 (Ti):** o job 0826.26 (Adalvo, "Campanha até 2 lotes", R$ 48.606,05, no nome da Fernanda Bileki, QLD, aberto em 01/10/2026; aparecia em "A conferir" no Extrato de 02/12/2026) também é teste. Fora da U.N. TESTES. O Ti pediu a exclusão da lixeira do Way-V. Saiu do bate e dos arquivos validados. Conferir no próximo export.
+- Adalvo aparece como cliente em vários testes (A.0038.26, A.0039.26, A.0043.26, 0001.26, 0826.26). `[hipótese]` é o cliente usado para testar; vale checar outros jobs Adalvo antes do fechamento.
 - P9 (filtro no Pixoom) continua útil para testes futuros.
 
 ## Premissas e quando revisar
