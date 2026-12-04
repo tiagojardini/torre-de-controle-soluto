@@ -115,7 +115,7 @@ Achados:
 | `bate-a-distribuir-ti` | Ti | Sobra: liberação parada Abbott 11.25 (R$ 100 mil) e Wider (Clientes 2027) |
 
 **Distribuição do Ti em 04/12/2026:**
-- 0722.26 GE saiu do bate: o contrato de recorrência cobre o job, então ele não é pendência. Os outros jobs do projeto GE 2018.0033 que estão no bate levam uma nota pedindo para confirmar se também estão cobertos. 0306.26 Avenue Hoche vai para a Akiza (EPD). 0086.26 Cosnova foi posto com a Akiza por ser Cosnova; ela deve confirmar.
+- 0722.26 GE saiu do bate. A operação de LEG finalizou o job sem liberar a parcela, porque o contrato da GE passou a ser de recorrência: antes era cobrado por job. O Ti está checando se a mudança vale para todas as áreas e desde quando. Isso define o que fazer com os outros jobs do projeto 2018.0033. Os outros jobs do projeto GE 2018.0033 que estão no bate levam uma nota pedindo para confirmar se também estão cobertos. 0306.26 Avenue Hoche vai para a Akiza (EPD). 0086.26 Cosnova foi posto com a Akiza por ser Cosnova; ela deve confirmar.
 - 0366.26 Higia foi cancelado. Vai no bate da EPD, na aba "Só para registro", fora da conta.
 - Eram teste: 0068.26, 0070.26, 0028.25 e 0835.26 (este confirmado pela CEO). Ver decisao-001.
 - A Ávita Care fica fora do bate (0833.26). A CEO pega com a Joci a planilha de realizado e previsto. Ver decisao-002.
