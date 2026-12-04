@@ -42,8 +42,7 @@
 - **Represado na operação:** marco atingido, parcela não liberada no Way-V (sem `FIN.001` aprovado). Responde a área.
 - **Represado no Financeiro:** `FIN.001` aprovado, sem nota. Responde o Marcos.
 **Marco atingido, como saber:** o Way-V não guarda o marco como campo (a condição é texto livre em "Observação / Condição de Faturamento"). Sinais no sistema: execução concluída (Data de Finalização), "Data de expectativa para faturamento" vencida, ou parcela enviada ao Financeiro. Sem esses sinais, quem confirma é o responsável do job, no bate.
-**Fica fora:** job "Aguardando aprovação" (carteira), job em andamento sem marco atingido (previsão) e job com nota emitida.
-**A validar:** recorte de "Aguardando aprovação" com a CEO.
+**Fica fora:** job "Aguardando aprovação" (carteira; decidido pelo Ti em 04/12/2026), job em andamento sem marco atingido (previsão) e job com nota emitida.
 
 ## A faturar (Pixoom · Orçamento de Receitas)
 **Status:** `[regra]` documentada pela fonte
@@ -57,6 +56,12 @@
 ## A conferir (Pixoom · Extrato de Projeto)
 **Status:** `[regra]` documentada pela fonte
 **Definição:** Job em que a ligação com o Omie é ambígua (há nota no projeto sem o nº do job, nota de mesmo valor, OS só aberta, parece teste, valor fora do padrão...). Fica **fora do total** de pendentes.
+
+## Aguardando aprovação (job)
+**Status:** Em validação (definido pelo Ti em 04/12/2026) · **Dono:** Operação
+**Definição:** Job cadastrado na Central de Jobs (`OPE.002`) que o **cliente ainda não aprovou**, por isso a equipe não pode começar a trabalhar. No Way-V aparece com "Aprovado? = Não", sem data de aprovação e na situação "A fazer"; ainda não tem registro na gestão do job (`OPE.009`/`OPE.010`).
+**Onde aparece:** aba "Aguardando aprovação" do Extrato de Projeto do Pixoom.
+**Uso:** é carteira, não represado. Na projeção de 2027 entra como promessa, com o mês que o responsável informar.
 
 ## Renovação provável
 **Status:** Rascunho · **Dono:** `[preencher]`

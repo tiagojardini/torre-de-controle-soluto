@@ -6,7 +6,7 @@
 
 | # | Pergunta | Recomendação do Ti | Resposta | Data |
 |---|---|---|---|---|
-| 1 | O represado considera só jobs abertos em 2026 (como o painel) ou aprovados a qualquer tempo (como o extrato)? Entram "A fazer" e "Aguardando aprovação"? | Qualquer tempo, com coluna de ano de abertura; "Aguardando aprovação" à parte | **Qualquer ano** (ciclo regulatório é longo). Aguardando aprovação: em aberto. decisao-002 | 2026-12-04 |
+| 1 | O represado considera só jobs abertos em 2026 (como o painel) ou aprovados a qualquer tempo (como o extrato)? Entram "A fazer" e "Aguardando aprovação"? | Qualquer tempo, com coluna de ano de abertura; "Aguardando aprovação" à parte | **Qualquer ano** (ciclo regulatório é longo). Aguardando aprovação **fica fora**: o cliente ainda não aprovou o job (é carteira). decisao-002 | 2026-12-04 |
 | 2 | O job "Venda de ativo" de R$ 1 mi (Sandoz, 2026.2171) é receita de serviço? Entra no número? | Separar e tratar como evento não recorrente | Ti suspeita de teste; vai checar com a Jocilaine. Segue fora do bate. | 2026-12-04 |
 | 3 | Depois de validar, onde fica a verdade: no Way-V/Omie (e o Pixoom reflete) ou numa planilha? | Na origem; a planilha é só o instrumento do bate | | |
 | 4 | Média histórica: qual janela? Só jobs? | Últimos 12 meses fechados, por cliente × tipo | | |

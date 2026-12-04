@@ -19,6 +19,8 @@ Perguntas 1 e 10 de `iniciativas/2026-12-orcamento-receitas/perguntas.md`. O Ti 
 3. **Composição de 2027:** o que não entrou em 2026 + o previsto já lançado no Omie + a renovação provável que a operação informar, com **+7% só como estimativa**. Cada parte em coluna própria (ver "Projeção de receita 2027" no glossário).
 4. **Uso seguinte (Ti):** comparar com a estrutura de custos para projetar quanto faturar a mais para a margem esperada e o bônus dos colaboradores.
 
+5. **"Aguardando aprovação" fica fora do represado** (Ti, 04/12/2026): é job cadastrado na Central de Jobs que o cliente ainda não aprovou para a equipe começar. É carteira.
+
 ## Consequências
 - A definição de Represado passa a "Em validação" no glossário, com o recorte de qualquer ano.
 - A consolidação de 14/12 entrega 2027 em colunas separadas: Represado confirmado · Previsto (Omie) · Renovação provável (+7%) · Promessa.
