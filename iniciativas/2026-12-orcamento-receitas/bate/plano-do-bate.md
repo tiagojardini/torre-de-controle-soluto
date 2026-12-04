@@ -81,7 +81,7 @@ Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112)
 
 | Para quem | Jobs | Valor | O que responde |
 |---|---|---|---|
-| Operação (18 planilhas) | 205 | R$ 506 mil não liberados | Marco atingido? Quanto e quando fatura? |
+| Operação (16 planilhas; Grasiele e Brenda numa só) | 205 | R$ 506 mil não liberados | Marco atingido? Quanto e quando fatura? |
 | Operação: Pipeline de jobs (fora do represado) | 35 | R$ 168 mil (valor do job) | O cliente vai aprovar? Mês de faturamento? Cancelar no Way-V? |
 | Marcos: liberado e sem nota | 231 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
 | Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
@@ -102,3 +102,8 @@ Achados:
 - Um arquivo por **área** (com filtro por responsável) ou um por **responsável**? Recomendação: por área, como anotado na reunião.
 - Os 154 jobs que só o Orçamento cobra entram no bate (recomendado) ou esperam a resposta de quem mantém o Pixoom?
 - Quem envia: o Ti, ou a Fernanda como revisora do fluxo?
+
+## Onde estão as planilhas
+- Para enviar: `raw/iniciativas/2026-12-orcamento-receitas/bate/enviar-2026-12-07/` no repositório local do Ti (fora do Git). São 16 da operação + 1 do Marcos, uma por destinatário.
+- Grasiele e Brenda recebem uma planilha conjunta (decisão do Ti, 04/12/2026: uma revisa a outra). A coluna Responsável diz de quem é cada linha.
+- As respostas voltam para `raw/iniciativas/2026-12-orcamento-receitas/bate/respostas/`, com o mesmo nome do arquivo enviado.
