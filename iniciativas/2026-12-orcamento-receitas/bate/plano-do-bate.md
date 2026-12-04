@@ -81,10 +81,13 @@ Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112)
 
 | Para quem | Jobs | Valor | O que responde |
 |---|---|---|---|
-| Operação (18 planilhas) | 239 | R$ 674 mil não liberados | Marco atingido? Quanto e quando fatura? |
-| Marcos: liberado e sem nota | 232 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
+| Operação (18 planilhas) | 205 | R$ 506 mil não liberados | Marco atingido? Quanto e quando fatura? |
+| Operação: Pipeline de jobs (fora do represado) | 35 | R$ 168 mil (valor do job) | O cliente vai aprovar? Mês de faturamento? Cancelar no Way-V? |
+| Marcos: liberado e sem nota | 231 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
 | Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
 | Marcos: FIN.002 concluído sem OS | 3 cobranças | R$ 5 mil | O que falta |
+
+Os 35 jobs Aguardando aprovação saíram da aba Jobs e foram para a aba "Pipeline de jobs" (Brenda 20, Grasiele 9, Jessica 4, Beatriz 1, Petra 1). Um deles, Aeskins 0280.26, tem valor de job de R$ 11 no Way-V e liberação de R$ 4.950: saiu da planilha do Marcos e ficou com nota para conferir.
 
 Achados:
 - **Liberações paradas:** 50 FIN.001 abertos e não aprovados (R$ 668 mil), quase todos criados pela migração de 10/11. Inclui Brazil Regulatory 2025.0016.02 (R$ 345 mil, parcela 2/2), Abbott 2025.0011 (R$ 100 mil, no nome do Ti) e Sandoz 0833.26 (R$ 97 mil, "faturar após a emissão do COA"). Vão na aba "Liberações paradas" de cada responsável. 20 outros abertos já têm a mesma parcela aprovada: sobra da migração, a limpar.
