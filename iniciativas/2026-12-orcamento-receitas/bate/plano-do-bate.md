@@ -112,7 +112,6 @@ Achados:
 | `bate-leg` | Natália Correa | Petra Ferronato, Beatriz Mendes, Julia Maria Gomes, Vitor Gomes dos Santos, Natália |
 | `bate-qld` | Paula Sousa | Paula |
 | `bate-financeiro-marcos` | Marcos | Liberado e sem nota, já faturados, concluído sem OS |
-| `bate-a-distribuir-ti` | Ti | Sobra: liberação parada Abbott 0011.25 (FIN.001 novo, parcela 1/3, R$ 100 mil, criada pelo Ti em 10/11/2026). A Wider foi para o LEG (Ti, 04/12). |
 
 **Distribuição do Ti em 04/12/2026:**
 - 0722.26 GE saiu do bate. A operação de LEG finalizou o job sem liberar a parcela, porque o contrato da GE passou a ser de recorrência: antes era cobrado por job. O Ti está checando se a mudança vale para todas as áreas e desde quando. Isso define o que fazer com os outros jobs do projeto 2018.0033. Os outros jobs do projeto GE 2018.0033 que estão no bate levam uma nota pedindo para confirmar se também estão cobertos. 0306.26 Avenue Hoche vai para a Akiza (EPD). 0086.26 Cosnova foi posto com a Akiza por ser Cosnova; ela deve confirmar.

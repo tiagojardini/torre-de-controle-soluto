@@ -24,3 +24,4 @@
 | 2026-12-04 | Ti: 0722.26 (GE) não é pendência; o contrato de recorrência cobre o job. | Fora do bate. Operação passa a 199 jobs, R$ 352 mil. Os outros jobs do projeto GE 2018.0033 levam nota para a área confirmar. |
 | 2026-12-04 | Ti: o contrato da GE era cobrado por job e passou a recorrência. O 0722.26 ficou fora porque o LEG o finalizou sem liberar a parcela. | Pendente: o Ti confirma se a mudança vale para todas as áreas e desde quando. |
 | 2026-12-04 | Ti excluiu FIN.001 de teste (0844.26, 0845.26, 0916.26, entre outros). A Wider (Clientes 2027) é de LEG. 0833.26 = R$ 97.212 (2 unidades), na lixeira do OPE.002. | As liberações de teste já estavam fora do bate. Wider foi para o bate do LEG. |
+| 2026-12-04 | Ti: a liberação Abbott 0011.25 (R$ 100 mil) era teste e foi excluída. | Nada mais a distribuir. O bate fica em 4 planilhas: EPD, LEG, QLD e Marcos. |

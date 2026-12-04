@@ -37,6 +37,7 @@ Os testes da integração Way-V → Omie ficaram registrados como jobs na U.N. *
   - 0070.26 Giordano, R$ 2.540, junto com o registro que ele gerou no `OPE.007`.
   - 0028.25 Abbott, R$ 1.000.
   Todos saíram do bate e estão marcados nos arquivos validados.
+- **04/12/2026, tarde (Ti):** também eram teste e foram excluídos: a liberação Abbott 0011.25 (FIN.001 novo, parcela 1/3, R$ 100 mil, criada em 10/11/2026) e os FIN.001 de teste dos jobs 0844.26, 0845.26 e 0916.26.
 - **0833.26 Sandoz, R$ 97.212:** não é Soluto. É job da Ávita Care que a Fernanda abriu para testar o fluxo da Ávita. O Ti excluiu o job e a parcela em Aprovações de Faturamento (id 282).
 - Adalvo aparece como cliente em vários testes (A.0038.26, A.0039.26, A.0043.26, 0001.26, 0826.26). `[hipótese]` é o cliente usado para testar; vale checar outros jobs Adalvo antes do fechamento.
 - P9 (filtro no Pixoom) continua útil para testes futuros.
