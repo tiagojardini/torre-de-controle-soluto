@@ -81,7 +81,7 @@ Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112)
 
 | Para quem | Jobs | Valor | O que responde |
 |---|---|---|---|
-| Operação (EPD 191 · LEG 3 · QLD 3 · Ávita Care 1 · a distribuir pelo Ti 6) | 204 | R$ 458 mil não liberados (EPD R$ 299 mil · LEG R$ 7 mil · QLD R$ 44 mil · Ávita Care R$ 97 mil · Ti R$ 10 mil) | Marco atingido? Quanto e quando fatura? |
+| Operação (EPD 181 · LEG 13 · QLD 3 · Ávita Care 1 · a distribuir pelo Ti 6) | 204 | R$ 458 mil não liberados (EPD R$ 271 mil · LEG R$ 35 mil · QLD R$ 44 mil · Ávita Care R$ 97 mil · Ti R$ 10 mil) | Marco atingido? Quanto e quando fatura? |
 | Operação: Pipeline de jobs (fora do represado) | 35 | R$ 168 mil (valor do job) | O cliente vai aprovar? Mês de faturamento? Cancelar no Way-V? |
 | Marcos: liberado e sem nota | 231 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
 | Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
@@ -108,14 +108,14 @@ Achados:
 
 | Planilha | Vai para | Equipe incluída |
 |---|---|---|
-| `bate-epd` | Grasiele e Brenda (uma revisa a outra) | Giovana Festuccia e Giovana Ravagnani (saíram do time, aparecem marcadas), Julia Maria Gomes, Mirella Andrade, Jessica Todesquini, Vitor Gomes dos Santos, Akiza Amorim, Grasiele, Brenda, Giovanna Oliveira |
-| `bate-leg` | Natália Correa | Petra Ferronato, Beatriz Mendes, Natália |
+| `bate-epd` | Grasiele e Brenda (uma revisa a outra) | Giovana Festuccia e Giovana Ravagnani (saíram do time, aparecem marcadas), Mirella Andrade, Jessica Todesquini, Akiza Amorim, Grasiele, Brenda, Giovanna Oliveira |
+| `bate-leg` | Natália Correa | Petra Ferronato, Beatriz Mendes, Julia Maria Gomes, Vitor Gomes dos Santos, Natália |
 | `bate-qld` | Paula Sousa | Paula |
 | `bate-avita-care` | Jocilaine (Joci) | À parte, como Ávita Care (Ti, 04/12/2026): Sandoz 0833.26 e a liberação parada de R$ 97 mil |
 | `bate-financeiro-marcos` | Marcos | Liberado e sem nota, já faturados, concluído sem OS |
 | `bate-a-distribuir-ti` | Ti | Jobs no nome do Ti ou sem responsável; o Ti distribui |
 
-Cada planilha tem a coluna Responsável em todas as abas. Julia e Vitor ficaram em EPD por indicação do Ti, embora os jobs deles estejam classificados como LEG no Pixoom.
+Cada planilha tem a coluna Responsável em todas as abas.
 
 - Para enviar: `raw/iniciativas/2026-12-orcamento-receitas/bate/enviar-por-area-2026-12-07/` no repositório local do Ti (fora do Git). A pasta `enviar-2026-12-07/` (por pessoa) ficou obsoleta.
 - As respostas voltam para `raw/iniciativas/2026-12-orcamento-receitas/bate/respostas/`, com o mesmo nome do arquivo enviado.
