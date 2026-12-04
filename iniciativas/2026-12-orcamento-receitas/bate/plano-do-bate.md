@@ -68,6 +68,28 @@ As respostas entram como `[promessa]`, com nome e data de quem respondeu. Nunca 
 
 A pressa vem do faturamento de dezembro: o que "vai faturar em dez/26" precisa chegar ao Marcos antes do fechamento.
 
+## Decisões do Ti (04/12/2026) — substituem o arquivo por área
+- **Uma planilha por responsável de job** e **uma para o Marcos** (o que já foi liberado e não faturou). Cada pessoa informa a expectativa de realização quando não há contrato ou previsão, e se a recorrência renova.
+- Jobs sem responsável, com "A definir" ou no nome do Ti vão para uma planilha "A distribuir", que o Ti repassa.
+- Recorrência e Clientes 2027 vão para quem tem mais jobs da proposta ou do cliente `[regra]`; sem jobs, para a referência da área (EPD Grasiele, LEG Natália, QLD Paula).
+
+## Corte operação × Financeiro (Way-V lido em 04/12/2026, só leitura) `[fato]` + `[regra]`
+
+Fonte: FIN.001 legado (`OLD_FIN.001`, 529 registros de 2026), FIN.001 novo (112) e FIN.002 novo (47), Soluto e Ávita. A migração de 10/11 copiou liberações do legado para o FIN.001 novo; as duplicatas (job + parcela + valor) foram contadas uma vez.
+
+**Regra:** liberado = soma das parcelas com "Aprovação para faturamento = Sim". Do a faturar do Pixoom, a parte até (liberado − faturado) é do Financeiro; o resto é da operação.
+
+| Para quem | Jobs | Valor | O que responde |
+|---|---|---|---|
+| Operação (18 planilhas) | 239 | R$ 674 mil não liberados | Marco atingido? Quanto e quando fatura? |
+| Marcos: liberado e sem nota | 232 | R$ 464 mil | Já faturou (NF)? Quando? O que trava? |
+| Marcos: já faturados (confirmar) | 113 | R$ 420 mil | Confirma a baixa |
+| Marcos: FIN.002 bloqueados | 32 cobranças | R$ 40 mil | O que falta |
+
+Achados:
+- **Liberações paradas:** 50 FIN.001 abertos e não aprovados (R$ 668 mil), quase todos criados pela migração de 10/11. Inclui Brazil Regulatory 2025.0016.02 (R$ 345 mil, parcela 2/2), Abbott 2025.0011 (R$ 100 mil, no nome do Ti) e Sandoz 0833.26 (R$ 97 mil, "faturar após a emissão do COA"). Vão na aba "Liberações paradas" de cada responsável. 20 outros abertos já têm a mesma parcela aprovada: sobra da migração, a limpar.
+- **Valor liberado ≠ valor do job** em 93 jobs (ex.: Sephora 0874.26, job R$ 513 no Pixoom, FIN.001 de R$ 1.539). O valor do job mudou depois da liberação, ou a liberação usou outro valor.
+
 ## Decisões do Ti (03/12/2026)
 - Um arquivo por área macro, com uma pessoa de referência: **LEG** Natália Correa · **EPD** Grasiele Gonçalves e Brenda Mendoza · **QLD** Paula Sousa. O xlsx mantém a coluna Responsável do job.
 - Os 154 jobs que só o Orçamento cobra **entram** no bate.
