@@ -4,6 +4,8 @@
 
 ## A ideia
 
+**Ajuste do Ti (08/12):** a reunião preenche a **própria planilha que a Grasiele recebeu por e-mail**, com ela compartilhando a tela e digitando. A pauta em lotes é só a cola do Ti (ordem, perguntas e o que o Omie mostra), não é mostrada a ela. Na aba Jobs, filtrar por Projeto e preencher o lote de uma vez (Ctrl+Enter); só "parte" desce linha a linha.
+
 A planilha de EPD tem 183 jobs, 41 liberações paradas e 33 jobs no Pipeline de jobs. Linha a linha não cabe numa reunião. A pauta junta as linhas em **41 lotes por projeto**, com uma pergunta fechada por lote. **14 lotes vão para a reunião**; eles cobrem quase todo o valor. Os outros 27 são pequenos e ficam com a equipe até sex 11/12.
 
 | Bloco | Lotes na reunião | Valor nesses lotes | Valor do bloco |
@@ -45,8 +47,8 @@ A planilha de EPD tem 183 jobs, 41 liberações paradas e 33 jobs no Pipeline de
 
 ## Depois da reunião
 
-1. O Ti salva a pauta respondida em `raw/.../bate/respostas/`.
-2. A torre espalha as respostas dos lotes para as colunas amarelas da planilha da área (um script, sem digitação).
+1. A Grasiele devolve a planilha da área por e-mail; o Ti salva em `raw/.../bate/respostas/`.
+2. A torre consolida as respostas (etapa de consolidação do plano do bate).
 3. Os lotes "Parte" e "Equipe confirma" seguem com a equipe até sex 11/12.
 4. O que for faturar em dez/26 vai para o Marcos antes do fechamento.
 5. Achados para `controles/`: valor da migração (5273), liberações 2/2 abertas pela migração, notas sem nº do job.
