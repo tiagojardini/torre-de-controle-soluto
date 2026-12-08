@@ -46,4 +46,5 @@
 | `iniciativas/2026-12-orcamento-receitas/bate/2026-12-03-triagem.md` | Triagem do represado e conteúdo dos xlsx do bate | rascunho |
 | `iniciativas/2026-12-orcamento-receitas/bate/plano-do-bate.md` | Plano do bate com a operação (não depende da CEO) | rascunho |
 | `iniciativas/2026-12-orcamento-receitas/bate/dicionario-das-planilhas.md` | O que é cada coluna das planilhas do bate, origem e comentário de ajuda | rascunho |
+| `iniciativas/2026-12-orcamento-receitas/bate/2026-12-08-cola-bate-qld.md` | Cola de uma página do Ti para o bate de QLD com a Paula | rascunho |
 | `iniciativas/2026-12-orcamento-receitas/` | Validação do Orçamento de Receitas (represado 2026, previsão 2027, renovação) | planejamento |
