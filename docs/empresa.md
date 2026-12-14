@@ -20,9 +20,9 @@ A empresa que fatura nunca varia entre parcelas do mesmo projeto.
 
 | Sigla | Nome | Gestor(a) |
 |---|---|---|
-| EPD | `[preencher]` | `[preencher]` |
-| LEG | `[preencher]` | `[preencher]` |
-| QLD | `[preencher]` | `[preencher]` |
+| EPD | Estratégia em Produto Regulado (Ti, 14/12/2026) | `[preencher]` |
+| LEG | Licenciamento de Empresas (assinatura da Natália Correa, 11/12/2026) | `[preencher]` |
+| QLD | Qualidade (assinatura da Paula Sousa, 09/12/2026) | `[preencher]` |
 | GET | Gestão Estratégica | `[preencher]` |
 
 > Atenção: "U.N." (unidade de negócio no Way-V) e "Área" (EPD/LEG/QLD/GET nos relatórios) não são a mesma coisa. Ver `docs/glossario.md`.
